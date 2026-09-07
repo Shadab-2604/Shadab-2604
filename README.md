@@ -1,24 +1,24 @@
 <div align="center">
 
-# 👋 Hey, I'm **Shaikh Shadab**
+# 👋 Hi, I'm **Shaikh Shadab**
 
-### 🚀 Full-Stack MERN Developer · Builder · Problem Solver
+### 🚀 Full-Stack Developer | MERN Stack | Next.js
 
-**I turn ideas into scalable, modern & production-ready web applications.**
+**Building scalable web applications, real-time platforms & AI-powered experiences.**
 
 <br/>
 
 <a href="https://shadab-dev.vercel.app/">
-  <img src="https://img.shields.io/badge/🌐_Portfolio-Visit_Website-7C3AED?style=for-the-badge" />
-</a>
-<a href="https://www.linkedin.com/in/shaikh-shadab-8937b7281/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/🌐_Portfolio-Visit_My_Portfolio-7C3AED?style=for-the-badge" />
 </a>
 <a href="https://github.com/Shadab-2604">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-Shadab--2604-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/shaikh-shadab-8937b7281/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:shaikhshadab2604@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
@@ -29,199 +29,55 @@
 
 ---
 
-## 🧠 About Me
+## 👨‍💻 About Me
+
+I'm a **Full-Stack MERN Developer** passionate about building modern, scalable and user-focused web applications.
+
+My experience spans **frontend development, backend engineering, REST APIs, authentication, real-time communication, cloud integrations and AI-powered features**.
 
 ```javascript
 const shadab = {
-    name: "Shaikh Shadab",
     role: "Full-Stack Developer",
-    location: "India 🇮🇳",
-
-    stack: {
-        frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-        backend: ["Node.js", "Express.js", "Python", "PHP"],
-        databases: ["MongoDB", "MySQL", "PL/SQL"],
-        languages: ["JavaScript", "TypeScript", "Java", "Python", "C#"]
-    },
-
-    currentlyBuilding: "ZERO 🚀",
-
-    achievements: [
-        "🥇 1st Place — Alegria Web-Weaving Hackathon",
-        "🥈 1st Runner-Up — CodeBug 2K25 Hackathon"
+    stack: "MERN",
+    
+    frontend: [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Tailwind CSS"
     ],
 
-    philosophy:
-        "Build. Break. Learn. Improve. Repeat."
+    backend: [
+        "Node.js",
+        "Express.js"
+    ],
+
+    database: [
+        "MongoDB"
+    ],
+
+    realtime: [
+        "WebRTC",
+        "WebSocket"
+    ],
+
+    integrations: [
+        "Cloudinary",
+        "BotPress"
+    ],
+
+    interests: [
+        "Full-Stack Development",
+        "Real-Time Applications",
+        "AI-Powered Applications"
+    ]
 };
 ```
 
 ---
 
-## ⚡ What I Do
-
-<table>
-<tr>
-<td width="50%">
-
-### 🎨 Frontend
-
-- ⚛️ React.js
-- ▲ Next.js
-- 📘 TypeScript
-- 🎨 Tailwind CSS
-- 📱 Responsive UI
-- ✨ Modern UX
-
-</td>
-
-<td width="50%">
-
-### ⚙️ Backend
-
-- 🟢 Node.js
-- 🚂 Express.js
-- 🐍 Python
-- 🔐 REST APIs
-- 🗄️ MongoDB
-- 🛢️ MySQL
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### ☁️ Cloud & Tools
-
-- ☁️ AWS
-- 🔷 Azure
-- 🐙 Git & GitHub
-- ☁️ Cloudinary
-- 🔌 REST APIs
-- 🔄 Git Workflows
-
-</td>
-
-<td width="50%">
-
-### 🧠 Engineering
-
-- 🏗️ System Design
-- 🔐 Authentication
-- 👥 RBAC
-- 📊 Data Processing
-- 🤖 GenAI / ML
-- 🚀 Scalable Applications
-
-</td>
-</tr>
-</table>
-
----
-
-# 🏆 Achievements
-
-<div align="center">
-
-| 🏅 Achievement | 📌 Event | 🚀 Project |
-|---|---|---|
-| 🥇 **1st Place** | Alegria Web-Weaving Hackathon | Radio Rewind |
-| 🥈 **1st Runner-Up** | CodeBug 2K25 — 24 Hour Hackathon | WebRoom |
-| ⚡ **Participant** | Microsoft's Fastest Coder First | Competitive Coding |
-
-</div>
-
-<br/>
-
-> 🏆 **Alegria Web-Weaving Hackathon**
->
-> Built **Radio Rewind in just 6 hours** and secured **1st place**.
-
----
-
-# 💼 Experience
-
-### 🤖 GenAI, Data Science & ML Intern
-
-**TCR Innovation** · Remote  
-`Oct 2024 — Dec 2024`
-
-- 📊 Built preprocessing pipelines using **Pandas**
-- 🧠 Applied feature engineering to improve ML workflows
-- 📈 Worked on model validation and performance optimization
-- 🤝 Collaborated within a **3-member development team**
-
----
-
-# 🚀 Featured Projects
-
-## 🤖 AgentX — Agent Management System
-
-**Next.js · TypeScript · Node.js · Express.js · MongoDB · Cloudinary**
-
-> A scalable platform for managing agents, tasks and automated workflows.
-
-**Highlights**
-
-- 📂 CSV/XLS upload support
-- 👥 Agent management dashboard
-- ⚡ Automated task assignment
-- ☁️ Cloudinary integration
-- 📊 Responsive admin interface
-- 🔐 Scalable backend architecture
-
-🔗 **[View Project →](https://github.com/Shadab-2604/AgentX)**
-
----
-
-## ✍️ Full-Stack Blog Platform
-
-**React · Node.js · Express.js · MongoDB**
-
-> A WordPress-inspired blogging platform with a complete administration system.
-
-**Highlights**
-
-- 🔐 Authentication
-- 👤 Role-based access control
-- ✍️ Blog management
-- 🔌 RESTful APIs
-- 🗄️ Optimized database queries
-- 📱 Responsive UI
-
-🔗 **[View Project →](https://github.com/Shadab-2604/Blog)**
-
----
-
-## 🏦 Java Banking System
-
-**Java · MySQL**
-
-> Console-based banking application with database integration.
-
-**Features**
-
-- 💳 Account management
-- 💰 Transactions
-- 🗄️ MySQL integration
-- 🔐 Basic banking workflows
-
-🔗 **[View Project →](https://github.com/Shadab-2604/JAVA-Banking)**
-
----
-
-## ☕ Full-Stack Cafe Website
-
-**PHP · MySQL**
-
-> Dynamic online coffee shop simulation with complete functionality.
-
-🔗 **[View Project →](https://github.com/Shadab-2604/Starabucks-PHP)**
-
----
-
-# 🛠️ Tech Arsenal
+# ⚡ Tech Stack
 
 <div align="center">
 
@@ -231,21 +87,154 @@ const shadab = {
 
 ### ⚙️ Backend
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,php,java,cs" />
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 
-### 🗄️ Databases
+### 🗄️ Database & Cloud
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres" />
+<img src="https://skillicons.dev/icons?i=mongodb,cloudinary" />
 
-### ☁️ Cloud & DevTools
+### 🛠️ Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,aws,azure,cloudflare,docker,vscode" />
+<img src="https://skillicons.dev/icons?i=git,github" />
 
 </div>
 
 ---
 
-# 📊 GitHub Analytics
+# 🚀 Featured Projects
+
+## 🌐 WebRoom — Campus Connect Platform
+
+**Node.js · Express.js · MongoDB · React · Cloudinary · WebRTC · WebSocket · BotPress**
+
+> An online learning and collaboration platform connecting students and teachers.
+
+### ✨ Features
+
+- 🔐 Secure authentication
+- 👥 Role-based access for multiple user types
+- 📝 Notes, assignments & tests management
+- 📅 Online meetings
+- 📊 Student data management
+- 🤖 AI-powered doubt solving
+- 🧠 AI quizzes & academic guidance
+- 📡 Real-time communication using WebSocket
+- 🎥 Real-time capabilities using WebRTC
+
+<a href="https://github.com/Shadab-2604/webroom">
+<img src="https://img.shields.io/badge/🔗_View_Project-181717?style=for-the-badge&logo=github" />
+</a>
+
+---
+
+## 🤖 AgentX — Agent Management System
+
+**Next.js · TypeScript · Node.js · Express.js · MongoDB · Cloudinary**
+
+> A scalable admin panel designed for managing agents and tasks efficiently.
+
+### ✨ Features
+
+- 👤 Agent management
+- 📋 Task management
+- 📂 CSV/XLS file uploads
+- ☁️ Cloudinary integration
+- ⚡ Automatic task assignment
+- 🏗️ Scalable backend architecture
+- 📱 Responsive admin interface
+
+<a href="https://github.com/Shadab-2604/AgentX">
+<img src="https://img.shields.io/badge/🔗_View_Project-181717?style=for-the-badge&logo=github" />
+</a>
+
+---
+
+## ✍️ Full-Stack Blog Platform
+
+**Node.js · Express.js · React.js · MongoDB**
+
+> A complete blogging platform with administration, authentication and REST APIs.
+
+### ✨ Features
+
+- 📝 Blog post creation & management
+- 🔐 Authentication
+- 👥 Role-based access control
+- ⚙️ Admin panel
+- 🔌 RESTful APIs
+- 🗄️ Optimized database queries
+
+<a href="https://github.com/Shadab-2604/Blog">
+<img src="https://img.shields.io/badge/🔗_View_Project-181717?style=for-the-badge&logo=github" />
+</a>
+
+---
+
+# 🏆 Achievements
+
+<div align="center">
+
+### 🥇 1st Rank — Alegria Web-Weaving Hackathon
+
+**Built "Radio Rewind" in only 6 hours** 🎵
+
+A retro music streaming website developed under a highly competitive time constraint.
+
+<br/>
+
+<img src="https://img.shields.io/badge/🏆-1st_Rank-gold?style=for-the-badge" />
+
+</div>
+
+---
+
+# 💼 Experience
+
+## 💻 Samatva Dynamics OPC Pvt Ltd
+
+**Full-Stack / Web Development**
+
+- 🎮 Contributed to **FiveM (GTA V) scripting and customization**
+- 🕹️ Worked on multiplayer server features
+- 🌐 Built and maintained web applications
+- ⚛️ Worked across both frontend and backend components
+
+---
+
+# 🎓 Education
+
+### BCA — Sahyog College
+
+📍 Thane, India  
+📅 **2022 — 2025**
+
+**GPA: 8.8 / 10**
+
+---
+
+# 🧠 What I Like Building
+
+```text
+┌─────────────────────────────────────────┐
+│                                         │
+│   🌐 Modern Web Applications             │
+│                                         │
+│   ⚡ Real-Time Applications              │
+│                                         │
+│   🤖 AI-Powered Features                 │
+│                                         │
+│   🔐 Secure Backend Systems              │
+│                                         │
+│   📡 WebRTC / WebSocket Applications     │
+│                                         │
+│   📊 Scalable REST APIs                  │
+│                                         │
+└─────────────────────────────────────────┘
+```
+
+---
+
+# 📊 GitHub Stats
 
 <div align="center">
 
@@ -265,17 +254,7 @@ const shadab = {
 
 ---
 
-# 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
-
-</div>
-
----
-
-# 📈 GitHub Activity
+# 📈 Contribution Graph
 
 <div align="center">
 
@@ -285,40 +264,38 @@ const shadab = {
 
 ---
 
-# 🎯 Currently
-
-```text
-🚀 Building       → ZERO
-🧠 Learning       → Advanced Full-Stack Architecture
-🤖 Exploring      → GenAI + AI-powered Applications
-⚡ Improving      → System Design & Backend Engineering
-🏗️ Experimenting  → New Web Technologies
-```
-
----
-
-# 💡 Developer Philosophy
+# 🔥 Current Focus
 
 <div align="center">
 
-### "Don't just write code. Build something people remember."
-
-<br/>
-
-**Learn → Build → Break → Debug → Improve → Ship 🚀**
+```text
+🚀 Full-Stack Development
+        ↓
+⚛️ React + Next.js
+        ↓
+🟢 Node.js + Express
+        ↓
+🍃 MongoDB
+        ↓
+📡 Real-Time Systems
+        ↓
+🤖 AI-Powered Applications
+        ↓
+☁️ Scalable Cloud Solutions
+```
 
 </div>
 
 ---
 
-# 🌐 Let's Connect
+# 📫 Let's Connect
 
 <div align="center">
 
-If you're working on something interesting, have a cool idea,
-or simply want to talk about technology...
+### 💬 Have an idea? Let's build it.
 
-### **Let's build something awesome together. 🚀**
+Whether it's a **web application, real-time platform, AI-powered product,**
+or an interesting technical challenge — I'm always interested in building cool things.
 
 <br/>
 
@@ -335,20 +312,8 @@ or simply want to talk about technology...
 </a>
 
 <a href="mailto:shaikhshadab2604@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-
-<a href="https://instagram.com/_shadab.shaikh">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
-
-<br/><br/>
-
-⭐ **If you like my work, consider giving my repositories a star!**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=120&section=footer" />
 
 </div>
 
@@ -356,6 +321,10 @@ or simply want to talk about technology...
 
 <div align="center">
 
-**Made with ❤️ & lots of ☕ by Shaikh Shadab**
+### ⚡ **Build. Learn. Solve. Ship. Repeat.**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=120&section=footer" />
 
 </div>
