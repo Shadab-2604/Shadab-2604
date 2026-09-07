@@ -4,7 +4,7 @@
 
 ### 🚀 Full-Stack Developer · MERN · Next.js
 
-**Building modern web applications, real-time platforms & AI-powered experiences.**
+**Building scalable web apps, real-time platforms & AI-powered experiences.**
 
 <br/>
 
@@ -17,13 +17,6 @@
 <a href="https://www.linkedin.com/in/shaikh-shadab-8937b7281/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="mailto:shaikhshadab2604@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Shadab-2604&label=PROFILE%20VIEWS&color=7C3AED&style=flat" />
 
 </div>
 
@@ -31,12 +24,11 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Full-Stack MERN Developer** passionate about building scalable web applications, REST APIs, and real-time experiences.
-
-- 🔭 Currently building **ZERO**
+- 💻 Full-Stack Developer focused on **MERN & Next.js**
+- ⚡ Interested in **real-time & AI-powered applications**
 - 🏆 **1st Rank** — Alegria Web-Weaving Hackathon
-- 🎓 **BCA** — Sahyog College · **8.8 GPA**
-- 📍 India 🇮🇳
+- 🎓 BCA · **8.8 GPA**
+- 🇮🇳 Based in India
 
 ---
 
@@ -50,42 +42,41 @@ I'm a **Full-Stack MERN Developer** passionate about building scalable web appli
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Work
 
 ### 🌐 WebRoom
 **Campus Connect Platform**
 
-A learning and collaboration platform with authentication, role-based access, AI-powered features, and real-time communication.
+A learning and collaboration platform with authentication, role-based access, AI features and real-time communication.
 
 `React` `Node.js` `Express` `MongoDB` `WebRTC` `WebSocket` `BotPress`
 
-[View Project →](https://github.com/Shadab-2604/webroom)
+[View Repository →](https://github.com/Shadab-2604/webroom)
 
 ---
 
 ### 🤖 AgentX
 **Agent Management System**
 
-Admin panel for managing agents and tasks with file uploads, automatic task assignment, and a scalable backend.
+Admin panel for managing agents and tasks with file uploads and automated task assignment.
 
 `Next.js` `TypeScript` `Node.js` `Express` `MongoDB` `Cloudinary`
 
-[View Project →](https://github.com/Shadab-2604/AgentX)
+[View Repository →](https://github.com/Shadab-2604/AgentX)
 
 ---
 
 ### ✍️ Blog Platform
-**Full-Stack Blogging Application**
 
-A blogging platform with authentication, role-based access control, admin management, and RESTful APIs.
+Full-stack blogging platform with authentication, role-based access control and REST APIs.
 
 `React` `Node.js` `Express` `MongoDB`
 
-[View Project →](https://github.com/Shadab-2604/Blog)
+[View Repository →](https://github.com/Shadab-2604/Blog)
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub
 
 <div align="center">
 
@@ -105,12 +96,6 @@ A blogging platform with authentication, role-based access control, admin manage
 
 ### 💬 Let's build something awesome.
 
-<a href="https://shadab-dev.vercel.app/">Portfolio</a> ·
-<a href="https://www.linkedin.com/in/shaikh-shadab-8937b7281/">LinkedIn</a> ·
-<a href="mailto:shaikhshadab2604@gmail.com">Email</a>
-
-<br/><br/>
-
-**Build. Learn. Ship. 🚀**
+**Build · Learn · Ship · Repeat 🚀**
 
 </div>
