@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="190" viewBox="0 0 480 190" fill="none">
+  <defs>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 600; fill: #00E599; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11px; fill: #9CA3AF; }
+      .text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; fill: #F5F7FA; }
+      .bold { font-weight: bold; fill: #F5F7FA; }
+      .tag { font-family: monospace; font-size: 11px; fill: #36B6FF; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" rx="6" fill="#080A0C" stroke="#27313A" stroke-width="1"/>
+  <g transform="translate(20, 25)">
+    <text x="0" y="0" class="title">SPECIALIZATION TOPICS // STARRED & ACTIVE DOMAINS</text>
+    <text x="0" y="16" class="sub">Key conceptual vectors across security and application engineering</text>
+  </g>
+  <line x1="20" y1="50" x2="460" y2="50" stroke="#27313A" stroke-width="1"/>
+  <g transform="translate(20, 65)">
+    <g transform="translate(0, 5)"><rect x="0" y="0" width="113.5" height="22" rx="11" fill="#11161C" stroke="#27313A" stroke-width="1"/><text x="56.75" y="15" class="tag" text-anchor="middle">#cybersecurity</text><rect x="121.5" y="0" width="91.0" height="22" rx="11" fill="#11161C" stroke="#27313A" stroke-width="1"/><text x="167.0" y="15" class="tag" text-anchor="middle">#full-stack</text><rect x="220.5" y="0" width="91.0" height="22" rx="11" fill="#11161C" stroke="#27313A" stroke-width="1"/><text x="266.0" y="15" class="tag" text-anchor="middle">#mern-stack</text><rect x="0" y="28" width="158.5" height="22" rx="11" fill="#11161C" stroke="#27313A" stroke-width="1"/><text x="79.25" y="43" class="tag" text-anchor="middle">#penetration-testing</text><rect x="166.5" y="28" width="61.0" height="22" rx="11" fill="#11161C" stroke="#27313A" stroke-width="1"/><text x="197.0" y="43" class="tag" text-anchor="middle">#python</text><rect x="235.5" y="28" width="61.0" height="22" rx="11" fill="#11161C" stroke="#27313A" stroke-width="1"/><text x="266.0" y="43" class="tag" text-anchor="middle">#nextjs</text><rect x="0" y="56" width="143.5" height="22" rx="11" fill="#11161C" stroke="#27313A" stroke-width="1"/><text x="71.75" y="71" class="tag" text-anchor="middle">#android-forensics</text><rect x="151.5" y="56" width="76.0" height="22" rx="11" fill="#11161C" stroke="#27313A" stroke-width="1"/><text x="189.5" y="71" class="tag" text-anchor="middle">#local-ai</text><rect x="235.5" y="56" width="61.0" height="22" rx="11" fill="#11161C" stroke="#27313A" stroke-width="1"/><text x="266.0" y="71" class="tag" text-anchor="middle">#ollama</text><rect x="304.5" y="56" width="98.5" height="22" rx="11" fill="#11161C" stroke="#27313A" stroke-width="1"/><text x="353.75" y="71" class="tag" text-anchor="middle">#cli-tooling</text><rect x="0" y="84" width="143.5" height="22" rx="11" fill="#11161C" stroke="#27313A" stroke-width="1"/><text x="71.75" y="99" class="tag" text-anchor="middle">#digital-forensics</text><rect x="151.5" y="84" width="68.5" height="22" rx="11" fill="#11161C" stroke="#27313A" stroke-width="1"/><text x="185.75" y="99" class="tag" text-anchor="middle">#fastapi</text></g>
+  </g>
+</svg>

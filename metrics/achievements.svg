@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="210" viewBox="0 0 480 210" fill="none">
+  <defs>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 600; fill: #00E599; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11px; fill: #9CA3AF; }
+      .text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; fill: #F5F7FA; }
+      .bold { font-weight: bold; fill: #F5F7FA; }
+      .tag { font-family: monospace; font-size: 11px; fill: #36B6FF; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" rx="6" fill="#080A0C" stroke="#27313A" stroke-width="1"/>
+  <g transform="translate(20, 25)">
+    <text x="0" y="0" class="title">GITHUB ACHIEVEMENTS // NATIVE RECOGNITION</text>
+    <text x="0" y="16" class="sub">Verified badges and milestones from GitHub profile</text>
+  </g>
+  <line x1="20" y1="50" x2="460" y2="50" stroke="#27313A" stroke-width="1"/>
+  <g transform="translate(20, 65)">
+    
+  <rect x="0" y="0" width="440" height="120" rx="4" fill="#11161C" stroke="#27313A" stroke-width="1"/>
+  <g transform="translate(15, 22)">
+    <text x="0" y="0" class="text">🏆 <tspan class="bold">Quickdraw:</tspan> Closed issue or PR within 5 minutes of opening</text>
+    <text x="0" y="25" class="text">🎯 <tspan class="bold">Pull Shark:</tspan> Pull request merged and integrated into mainline</text>
+    <text x="0" y="50" class="text">⚡ <tspan class="bold">YOLO:</tspan> Merged pull request without code review</text>
+    <text x="0" y="75" class="text">🎖️ <tspan class="bold">Arctic Code Vault Contributor:</tspan> Code preserved in archival program</text>
+  </g>
+
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="250" viewBox="0 0 480 250" fill="none">
+  <defs>
+    <style>
+      .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 600; fill: #00E599; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 11px; fill: #9CA3AF; }
+      .text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 12px; fill: #F5F7FA; }
+      .bold { font-weight: bold; fill: #F5F7FA; }
+      .tag { font-family: monospace; font-size: 11px; fill: #36B6FF; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" rx="6" fill="#080A0C" stroke="#27313A" stroke-width="1"/>
+  <g transform="translate(20, 25)">
+    <text x="0" y="0" class="title">REPOSITORY INTELLIGENCE // FEATURED SUITE</text>
+    <text x="0" y="16" class="sub">Engineered solutions across cybersecurity, AI & full-stack</text>
+  </g>
+  <line x1="20" y1="50" x2="460" y2="50" stroke="#27313A" stroke-width="1"/>
+  <g transform="translate(20, 65)">
+    
+  <g transform="translate(0, 0)">
+    <rect x="0" y="0" width="215" height="75" rx="4" fill="#11161C" stroke="#27313A" stroke-width="1"/>
+    <text x="10" y="20" class="bold" fill="#00E599">🛡️ sscli</text>
+    <text x="10" y="38" class="sub">System Security &amp; Intelligence CLI</text>
+    <text x="10" y="58" class="tag">Python · Multi-Platform</text>
+  </g>
+  <g transform="translate(225, 0)">
+    <rect x="0" y="0" width="215" height="75" rx="4" fill="#11161C" stroke="#27313A" stroke-width="1"/>
+    <text x="10" y="20" class="bold" fill="#36B6FF">🧠 ZERO AI</text>
+    <text x="10" y="38" class="sub">Local-first AI Desktop Assistant</text>
+    <text x="10" y="58" class="tag">PySide6 · Ollama · RAG</text>
+  </g>
+  <g transform="translate(0, 85)">
+    <rect x="0" y="0" width="215" height="75" rx="4" fill="#11161C" stroke="#27313A" stroke-width="1"/>
+    <text x="10" y="20" class="bold" fill="#00E599">🔬 WRS</text>
+    <text x="10" y="38" class="sub">Android Forensics &amp; Recovery</text>
+    <text x="10" y="58" class="tag">ADB · Kali · Forensics</text>
+  </g>
+  <g transform="translate(225, 85)">
+    <rect x="0" y="0" width="215" height="75" rx="4" fill="#11161C" stroke="#27313A" stroke-width="1"/>
+    <text x="10" y="20" class="bold" fill="#36B6FF">⚡ AgentX</text>
+    <text x="10" y="38" class="sub">Agent &amp; Task Orchestration</text>
+    <text x="10" y="58" class="tag">Next.js · TypeScript · MERN</text>
+  </g>
+
+  </g>
+</svg>
