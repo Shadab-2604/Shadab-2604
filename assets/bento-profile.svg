@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="454" viewBox="0 0 960 454" role="img" aria-labelledby="title desc">
+<title id="title">Shaikh Shadab — engineering portfolio</title>
+<desc id="desc">AI engineering, backend systems, cybersecurity, BCA CGPA 8.79, and first rank at Alegria Web-Weaving Hackathon.</desc>
+<defs><linearGradient id="hero" x2="1" y2="1"><stop stop-color="#152536"/><stop offset="1" stop-color="#101822"/></linearGradient><linearGradient id="ai" x2="1" y2="1"><stop stop-color="#102e28"/><stop offset="1" stop-color="#14231f"/></linearGradient><pattern id="dots" width="17" height="17" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#9ab3cf" opacity=".2"/></pattern></defs>
+<g font-family="Segoe UI, Arial, Helvetica, sans-serif">
+<rect x="1" y="1" width="958" height="158" rx="18" fill="url(#hero)" stroke="#33485d"/>
+<path d="M665 2 H942 Q958 2 958 19 V141 Q958 158 942 158 H665Z" fill="url(#dots)"/>
+<text x="31" y="37" font-size="14" fill="#8fc7ff" font-weight="600" letter-spacing="2.2">SOFTWARE &amp; AI ENGINEERING</text>
+<text x="29" y="91" fill="#f0f6fc" font-size="48" font-weight="700">Shaikh Shadab</text>
+<text x="31" y="126" fill="#b7c8da" font-size="22">AI engineering · Backend systems · Cybersecurity</text>
+<g fill="none" stroke="#76bafa" stroke-width="1.6" opacity=".8"><path d="M749 80 L799 41 L862 80 L799 119Z M799 41 V119 M749 80 H862 M862 80 L904 40 M862 80 L904 120"/><circle cx="799" cy="80" r="15" fill="#172c42"/><circle cx="749" cy="80" r="5" fill="#79baff"/><circle cx="799" cy="41" r="5" fill="#79baff"/><circle cx="799" cy="119" r="5" fill="#79baff"/><circle cx="862" cy="80" r="5" fill="#79baff"/><circle cx="904" cy="40" r="4" fill="#79baff"/><circle cx="904" cy="120" r="4" fill="#79baff"/></g>
+<rect x="1" y="171" width="568" height="146" rx="17" fill="url(#ai)" stroke="#31594e"/>
+<g transform="translate(28 196)" stroke="#8ae7ba" fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="24" height="24" rx="5"/><path d="M10 0 V4 M22 0 V4 M10 28 V32 M22 28 V32 M0 10 H4 M0 22 H4 M28 10 H32 M28 22 H32 M12 12 H20 V20 H12Z"/></g>
+<text x="72" y="215" fill="#e9fff3" font-size="27" font-weight="700">Applied AI &amp; automation</text>
+<text x="29" y="253" fill="#b8d5c6" font-size="20">Local LLMs, RAG and intelligent workflows.</text>
+<text x="29" y="283" fill="#b8d5c6" font-size="20">Building practical, privacy-first AI applications.</text>
+<rect x="581" y="171" width="378" height="146" rx="17" fill="#1a293f" stroke="#354b67"/>
+<g transform="translate(605 196)" fill="none" stroke="#a5caff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 2 L29 7 V17 C29 25 22 30 16 33 C10 30 3 25 3 17 V7Z M10 17 L14 21 L23 12"/></g>
+<text x="650" y="215" fill="#f1f6ff" font-size="27" font-weight="700">Secure systems</text>
+<text x="606" y="253" fill="#c2d2e7" font-size="20">Defensive tooling, auditing</text>
+<text x="606" y="283" fill="#c2d2e7" font-size="20">and privacy by design.</text>
+<rect x="1" y="329" width="309" height="124" rx="17" fill="#20252e" stroke="#3a4351"/>
+<text x="27" y="382" fill="#f0f6fc" font-size="42" font-weight="700">8.79</text>
+<text x="29" y="417" fill="#b8c4d1" font-size="19">BCA CGPA</text>
+<rect x="322" y="329" width="637" height="124" rx="17" fill="#30291e" stroke="#68543a"/>
+<g transform="translate(350 353)" fill="none" stroke="#f0ca82" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2 H30 V12 C30 23 25 28 19 28 C13 28 8 23 8 12Z M8 5 H2 V12 Q2 20 10 20 M30 5 H36 V12 Q36 20 28 20 M19 28 V36 M10 36 H28"/></g>
+<text x="400" y="382" fill="#ffe4ae" font-size="36" font-weight="700">1st Rank</text>
+<text x="400" y="417" fill="#e0cfad" font-size="20">Alegria Web-Weaving Hackathon</text>
+</g></svg>
