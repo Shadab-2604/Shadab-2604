@@ -1,110 +1,24 @@
-<!-- Profile bento layout · GitHub-native Markdown and repository-hosted SVG -->
-<div align="center">
+# Shaikh Shadab
 
-<img src="./assets/bento-profile.svg" width="100%" alt="Shaikh Shadab — AI engineering, backend systems, cybersecurity, BCA CGPA 8.79 and first rank at Alegria Web-Weaving Hackathon" />
+I started out building web applications with React and Node.js. These days I spend more time writing Python tools, working on backend systems, and figuring out how to run AI applications locally without exposing private data.
 
-<p>
-  <a href="https://shadab-dev.vercel.app/"><strong>Portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/shaikh-shadab-8937b7281/"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/Shadab-2604?tab=repositories"><strong>Repositories</strong></a>
-</p>
+[Portfolio](https://shadab-dev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shaikh-shadab-8937b7281/) · [All repositories](https://github.com/Shadab-2604?tab=repositories)
 
-</div>
+### What I've built
 
-I'm a software developer with a background in full-stack development and cybersecurity, expanding into applied AI engineering. I build practical software with a focus on reliable backend architecture, automation and data privacy.
+| Project | What it does |
+| :--- | :--- |
+| [ZERO](https://github.com/Shadab-2604/ZERO) | A desktop assistant that runs models through Ollama, retrieves information from local documents and supports voice interaction. |
+| [EnvHunter](https://github.com/Shadab-2604/envhunter) | Scans GitHub repositories and commit history for exposed environment files without collecting the secret values. |
+| [systemscan](https://github.com/Shadab-2604/sscli) | Python command-line toolkit for system auditing, malware inspection, network and storage diagnostics. |
+| [AgentX](https://github.com/Shadab-2604/AgentX) | Imports tasks from spreadsheets and distributes them to agents using a round-robin algorithm. |
+| [WRS](https://github.com/Shadab-2604/wrs) | Android digital forensics toolkit with evidence verification and reporting for authorized analysis. |
+| [WebRoom](https://github.com/Shadab-2604/webroom) | My academic collaboration project for students and teachers, with messaging and shared study materials. |
 
-## Selected projects
+### What I'm working on
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shadab-2604/ZERO">ZERO AI</a></h3>
-      <strong>Local-first AI assistant</strong>
-      <p>Offline model inference, document retrieval, voice interaction and desktop automation.</p>
-      <code>Python</code> <code>Ollama</code> <code>PySide6</code> <code>SQLite</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shadab-2604/envhunter">EnvHunter</a></h3>
-      <strong>Defensive repository auditor</strong>
-      <p>Identifies exposed environment configuration file locations without extracting secrets.</p>
-      <code>Python</code> <code>GitHub API</code> <code>SQLite</code> <code>Rich</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shadab-2604/sscli">SSCLI</a></h3>
-      <strong>System security &amp; diagnostics</strong>
-      <p>Cross-platform system auditing, static malware inspection and storage diagnostics.</p>
-      <code>Python</code> <code>CLI</code> <code>Linux</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shadab-2604/AgentX">AgentX</a></h3>
-      <strong>Task management platform</strong>
-      <p>Agent management and round-robin task distribution from CSV and Excel files.</p>
-      <code>Next.js</code> <code>TypeScript</code> <code>MongoDB</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shadab-2604/wrs">WRS</a></h3>
-      <strong>Digital forensics toolkit</strong>
-      <p>Android evidence acquisition, cryptographic verification and forensic reporting for authorized analysis.</p>
-      <code>Python</code> <code>ADB</code> <code>SQLite</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shadab-2604/webroom">WebRoom</a></h3>
-      <strong>Academic collaboration workspace</strong>
-      <p>Student and teacher collaboration with messaging, study materials and AI-assisted tutoring.</p>
-      <code>React</code> <code>Node.js</code> <code>MongoDB</code>
-    </td>
-  </tr>
-</table>
+Learning more about retrieval-augmented generation (RAG), local language models and n8n automation. I'm particularly interested in where these tools can reduce repetitive work in software development and security.
 
-## Technical stack
+**Tools I use:** Python, JavaScript, TypeScript, Node.js, Next.js, MongoDB, SQLite, Git, Docker and Linux.
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Languages &amp; systems</h3>
-      <img src="https://skillicons.dev/icons?i=python,js,ts,bash,linux" alt="Python, JavaScript, TypeScript, Bash, Linux" />
-      <p>Python · JavaScript · TypeScript · Bash · Linux</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Frontend &amp; backend</h3>
-      <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi" alt="React, Next.js, Node.js, Express, FastAPI" />
-      <p>React · Next.js · Node.js · Express · FastAPI</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Data &amp; developer tooling</h3>
-      <img src="https://skillicons.dev/icons?i=mongodb,sqlite,docker,git,github" alt="MongoDB, SQLite, Docker, Git, GitHub" />
-      <p>MongoDB · SQLite · Docker · Git · GitHub</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>AI &amp; cybersecurity</h3>
-      <p><code>Ollama</code> <code>RAG</code> <code>n8n</code></p>
-      <p><code>Burp Suite</code> <code>Wireshark</code> <code>OWASP</code> <code>Nmap</code></p>
-    </td>
-  </tr>
-</table>
-
-## Current focus
-
-- Applied AI engineering and local Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG) and grounded AI applications
-- AI agents and workflow automation with n8n
-- Secure backend architecture and privacy by design
-
-## GitHub activity
-
-<p align="center">
-  <img src="./metrics/isocalendar.svg" width="49%" alt="GitHub contribution calendar" />
-  <img src="./metrics/languages.svg" width="49%" alt="Repository language distribution" />
-</p>
-
-<p align="center">
-  <sub>GitHub metrics generated by <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a>.</sub>
-</p>
+Bachelor of Computer Applications (8.79 CGPA) · First place, Alegria Web-Weaving Hackathon.
