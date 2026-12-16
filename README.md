@@ -4,11 +4,11 @@
 <img src="./assets/bento-profile.svg" width="100%" alt="Shaikh Shadab — AI engineering, backend systems, cybersecurity, BCA CGPA 8.79 and first rank at Alegria Web-Weaving Hackathon" />
 
 <p>
-  <a href="https://shadab-dev.vercel.app/"><strong>Portfolio ↗</strong></a>
+  <a href="https://shadab-dev.vercel.app/"><strong>Portfolio</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/shaikh-shadab-8937b7281/"><strong>LinkedIn ↗</strong></a>
+  <a href="https://www.linkedin.com/in/shaikh-shadab-8937b7281/"><strong>LinkedIn</strong></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/Shadab-2604?tab=repositories"><strong>Repositories ↗</strong></a>
+  <a href="https://github.com/Shadab-2604?tab=repositories"><strong>Repositories</strong></a>
 </p>
 
 </div>
@@ -20,13 +20,13 @@ I'm a software developer with a background in full-stack development and cyberse
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shadab-2604/ZERO">ZERO AI ↗</a></h3>
+      <h3><a href="https://github.com/Shadab-2604/ZERO">ZERO AI</a></h3>
       <strong>Local-first AI assistant</strong>
       <p>Offline model inference, document retrieval, voice interaction and desktop automation.</p>
       <code>Python</code> <code>Ollama</code> <code>PySide6</code> <code>SQLite</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shadab-2604/envhunter">EnvHunter ↗</a></h3>
+      <h3><a href="https://github.com/Shadab-2604/envhunter">EnvHunter</a></h3>
       <strong>Defensive repository auditor</strong>
       <p>Identifies exposed environment configuration file locations without extracting secrets.</p>
       <code>Python</code> <code>GitHub API</code> <code>SQLite</code> <code>Rich</code>
@@ -34,13 +34,13 @@ I'm a software developer with a background in full-stack development and cyberse
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shadab-2604/sscli">SSCLI ↗</a></h3>
+      <h3><a href="https://github.com/Shadab-2604/sscli">SSCLI</a></h3>
       <strong>System security &amp; diagnostics</strong>
       <p>Cross-platform system auditing, static malware inspection and storage diagnostics.</p>
       <code>Python</code> <code>CLI</code> <code>Linux</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shadab-2604/AgentX">AgentX ↗</a></h3>
+      <h3><a href="https://github.com/Shadab-2604/AgentX">AgentX</a></h3>
       <strong>Task management platform</strong>
       <p>Agent management and round-robin task distribution from CSV and Excel files.</p>
       <code>Next.js</code> <code>TypeScript</code> <code>MongoDB</code>
@@ -48,13 +48,13 @@ I'm a software developer with a background in full-stack development and cyberse
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shadab-2604/wrs">WRS ↗</a></h3>
+      <h3><a href="https://github.com/Shadab-2604/wrs">WRS</a></h3>
       <strong>Digital forensics toolkit</strong>
       <p>Android evidence acquisition, cryptographic verification and forensic reporting for authorized analysis.</p>
       <code>Python</code> <code>ADB</code> <code>SQLite</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shadab-2604/webroom">WebRoom ↗</a></h3>
+      <h3><a href="https://github.com/Shadab-2604/webroom">WebRoom</a></h3>
       <strong>Academic collaboration workspace</strong>
       <p>Student and teacher collaboration with messaging, study materials and AI-assisted tutoring.</p>
       <code>React</code> <code>Node.js</code> <code>MongoDB</code>
